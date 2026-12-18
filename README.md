@@ -20,6 +20,7 @@ To provide a comprehensive directory of online tools that help people accomplish
 * [Image Tools](#image-tools)
 * [Calculators and Math](#calculators-and-math)
 * [Text and Writing](#text-and-writing)
+* [Utilities](#utilities)
 
 ### Image Tools
 
@@ -32,6 +33,10 @@ To provide a comprehensive directory of online tools that help people accomplish
 ### Text and Writing
 
 * [PCNotepad](https://pcnotepad.com/) - Simple, clean online notepad for quick text editing and note-taking without any distractions.
+
+### Utilities
+
+* [Social Booster Up Shadowban Checker](https://socialboosterup.com/tools/shadowban-checker/) - Checks public account signals for possible shadowban or reduced visibility on TikTok, Instagram, and YouTube.
 
 ---
 
@@ -65,6 +70,6 @@ To the extent possible under law, the contributors have waived all copyright and
 
 ## Star History
 
-If you find this collection useful, please consider giving it a ⭐ on GitHub and sharing it with others!
+If you find this collection helpful, please consider giving it a star ⭐ to help others discover these useful tools!
 
 **Maintained with ❤️ by the community**
