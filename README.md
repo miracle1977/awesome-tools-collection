@@ -70,6 +70,6 @@ To the extent possible under law, the contributors have waived all copyright and
 
 ## Star History
 
-If you find this collection helpful, please consider giving it a star ⭐ to help others discover these useful tools!
+If you find this collection useful, please consider giving it a ⭐ on GitHub and sharing it with others!
 
 **Maintained with ❤️ by the community**
