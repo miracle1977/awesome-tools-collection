@@ -20,6 +20,7 @@ To provide a comprehensive directory of online tools that help people accomplish
 * [Image Tools](#image-tools)
 * [Calculators and Math](#calculators-and-math)
 * [Text and Writing](#text-and-writing)
+* [Utilities](#utilities)
 
 ### Image Tools
 
@@ -32,6 +33,10 @@ To provide a comprehensive directory of online tools that help people accomplish
 ### Text and Writing
 
 * [PCNotepad](https://pcnotepad.com/) - Simple, clean online notepad for quick text editing and note-taking without any distractions.
+
+### Utilities
+
+* [Social Booster Up Hashtag Generator](https://socialboosterup.com/tools/hashtag-generator/) - Generates relevant hashtags from a keyword or topic for TikTok, Instagram, and YouTube.
 
 ---
 
@@ -60,11 +65,3 @@ Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md)
 [![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work.
-
----
-
-## Star History
-
-If you find this collection useful, please consider giving it a ⭐ on GitHub and sharing it with others!
-
-**Maintained with ❤️ by the community**
